@@ -42,7 +42,8 @@ digit-classifier/
 ├── data/              # MNIST data (downloaded by the code)
 ├── notebooks/         # Exploration and experiments
 ├── src/
-│   ├── preprocess.py  # Data loading and cleaning
+│   ├── clean_data.py       # Data cleaning and scaling
+│   ├── select_features.py  # Feature selection and PCA
 │   ├── train.py       # Model building and training
 │   └── evaluate.py    # Accuracy and confusion matrix
 ├── app.py             # Streamlit web app
@@ -58,6 +59,13 @@ Clone the repo and install the packages:
 git clone <repo-link>
 cd digit-classifier
 pip install -r requirements.txt
+```
+
+Clean the data and select features (run these from the repo folder):
+
+```
+python src/clean_data.py
+python src/select_features.py
 ```
 
 Train the model:
